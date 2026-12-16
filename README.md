@@ -1,3 +1,2 @@
 ### Researcher in Theoretical Biological Physics
-Email: jthochstetter(gmail)com
-
+Email: jth42[at]cam.ac.ul
