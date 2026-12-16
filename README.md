@@ -1,2 +1,2 @@
 ### Researcher in Theoretical Biological Physics
-Email: jth42[at]cam.ac.ul
+Email: jth42[at]cam.ac.uk
